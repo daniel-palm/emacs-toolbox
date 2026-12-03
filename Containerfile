@@ -2,7 +2,7 @@ FROM ghcr.io/ublue-os/arch-toolbox:latest
 
 # Everything comes from the official Arch repos, so no AUR/build user is needed.
 RUN pacman -Syu --noconfirm \
-        emacs-wayland \
+        emacs \
         ttf-jetbrains-mono \
         noto-fonts-cjk \
         glibc-locales \
